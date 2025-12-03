@@ -1,0 +1,20 @@
+Tóm tắt luồng hoạt động (Data Flow)
+Vào trang chủ (/):
+
+HomePage gọi BlogService.getAllPosts().
+
+Lấy danh sách từ mockData.ts -> Hiển thị list bài viết dạng thẻ.
+
+Bấm vào bài viết:
+
+Link chuyển hướng sang /post/1 (ví dụ ID là 1).
+
+Router nhận diện URL khớp với post/:id -> Render PostDetailPage.
+
+Trang chi tiết (/post/1):
+
+Dùng useParams() để lấy số 1 từ URL.
+
+Gọi BlogService.getPostById("1").
+
+Lấy nội dung Markdown -> Dùng <ReactMarkdown> để biến nó thành HTML đẹp đẽ (tự động có thẻ h1, h2, đậm, nghiêng...).
